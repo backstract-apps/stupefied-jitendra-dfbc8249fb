@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: stupefied-jitendra-dfbc8249fb-srv
+  namespace: apps-release
+spec:
+  selector:
+    app: stupefied-jitendra-dfbc8249fb
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
